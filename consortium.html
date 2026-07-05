@@ -1,0 +1,337 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About the Consortium | SMS Library Consortium</title>
+  <meta name="description" content="Read about the SMS Library Consortium mission, executive committee members, and consortium bylaws.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <style>
+ .mission-title{
+    font-size:1.35rem;
+    font-weight:700;
+    color:var(--primary-dark);
+    margin-bottom:1.2rem;
+}
+
+.mission-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:14px;
+    margin-bottom:2rem;
+}
+
+.mission-card{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:16px 18px;
+    background:#f8fafc;
+    border:1px solid #5c6570;
+    border-radius:12px;
+    text-decoration:none;
+    transition:.3s ease;
+}
+
+.mission-text,
+.arrow{
+    color:var(--primary-dark);
+    transition:.3s ease;
+}
+
+.mission-text{
+    font-size:1rem;
+    font-weight:600;
+}
+
+.arrow{
+    font-size:20px;
+}
+
+.mission-card:hover{
+    background:var(--primary-accent);
+    border-color:var(--primary-accent);
+    transform:translateY(-2px);
+}
+
+.mission-text:hover
+{
+  color:var(--primary-dark);
+}
+.mission-card:hover,
+.mission-card:hover .arrow{
+    color:#9d8e8e;
+}
+
+.bylaw-title{
+    font-size:1.2rem;
+    font-weight:700;
+    color:var(--primary-dark);
+    border-top:1px solid #e2e8f0;
+    padding-top:1.5rem;
+    margin-bottom:1rem;
+}
+    </style>
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="logo-link">
+        <div class="logo-icon">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 21C12 21 7.5 17.5 3 17.5V4.5C7.5 4.5 12 8 12 8C12 8 16.5 4.5 21 4.5V17.5C16.5 17.5 12 21 12 21Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M12 8V21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M12 4V8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <path d="M10 6H14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <h1>SMS Library Consortium</h1>
+          <p>Connecting Seminary Libraries</p>
+        </div>
+      </a>
+
+      <!-- Mobile Toggle -->
+      <button class="mobile-toggle" id="mobile-menu-toggle" aria-label="Toggle navigation">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4 6H20M4 12H20M4 18H20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+
+      <!-- Desktop Nav -->
+      <nav class="nav-menu" id="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="union-catalogue.html" class="nav-link">Union Catalogue</a>
+        <a href="e-resources.html" class="nav-link">E-Resources</a>
+        <a href="institutional-repository.html" class="nav-link">Institutional Repository</a>
+        <a href="digital-archives.html" class="nav-link">Digital Archives</a>
+        <a href="member-libraries.html" class="nav-link">Member Libraries</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="training.html" class="nav-link">Training</a>
+        <a href="consortium.html" class="nav-link active">Consortium</a>
+              <!-- Mobile Login/Sign Up (Visible only on Mobile Drawer) -->
+        <div class="mobile-login-wrapper">
+          <a href="page1.html" class="btn-primary-mobile">Login</a>
+          <a href="#" class="btn-outline-mobile">Sign Up</a>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn search-trigger-btn" onclick="document.getElementById('search-modal').classList.add('active'); document.getElementById('search-modal-input').focus();" aria-label="Open search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M21 21L15 15M17 10C17 13.866 13.866 17 10 17C6.13401 17 3 13.866 3 10C3 6.13401 6.13401 3 10 3C13.866 3 17 6.13401 17 10Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <a href="#" class="btn-outline-sm">Sign Up</a>
+        <a href="page1.html" class="btn-primary-sm">Login</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Hero Banner -->
+  <section class="page-hero">
+    <div class="container page-hero-container">
+      <h2>Consortium Structure & Governance</h2>
+      <p>Mission, bylaws, guidelines, and committee details of the Syro-Malabar Seminary Library Consortium.</p>
+    </div>
+  </section>
+
+  <!-- Main Content Layout -->
+  <main class="container" style="margin-bottom: 6rem;">
+    
+    <!-- Search Bar widget -->
+    <div class="catalogue-search-filter-bar" style="margin-bottom: 3rem;">
+      <h3 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 0.5rem; color: var(--slate-800);">Search Consortium Documents</h3>
+      <div class="catalogue-search-wrapper">
+        <div class="catalogue-search-input-area" style="background-color: var(--slate-100);">
+          <svg class="search-icon-inside" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 21L15 15M17 10C17 13.866 13.866 17 10 17C6.13401 17 3 13.866 3 10C3 6.13401 6.13401 3 10 3C13.866 3 17 6.13401 17 10Z"></path>
+          </svg>
+          <input type="text" class="search-bar-input" placeholder="Search bylaws, papers or PDF folders...">
+        </div>
+        <button class="catalogue-search-btn">Search Documents</button>
+      </div>
+    </div>
+
+    <!-- Split Page Layout -->
+    <div class="home-split-layout">
+      
+      <!-- Left Column: Mission & Bylaws -->
+      <section class="updates-column" style="flex: 2;">
+        <div class="section-title-area">
+          <h3 class="section-title">Consortium Mission & Bylaws</h3>
+        </div>
+        
+        <div style="background-color: white; padding: 2rem; border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); margin-bottom: 2rem;">
+
+             <h4 class="mission-title">Our Core Mission</h4>
+
+              <div class="mission-grid">
+
+                  <a href="#objectives" class="mission-card">
+                      <span class="mission-text">Objectives</span>
+                      <span class="arrow">&rarr;</span>
+                  </a>
+
+                  <a href="#bylaws" class="mission-card">
+                      <span class="mission-text">Bylaws</span>
+                      <span class="arrow">&rarr;</span>
+                  </a>
+
+                  <a href="#membership" class="mission-card">
+                      <span class="mission-text">Membership</span>
+                      <span class="arrow">&rarr;</span>
+                  </a>
+
+                  <a href="#committees" class="mission-card">
+                      <span class="mission-text">Committees</span>
+                      <span class="arrow">&rarr;</span>
+                  </a>
+
+              </div>
+
+              
+
+              
+          <h4 style="font-size: 1.2rem; font-weight: 700; color: var(--primary-dark); margin-bottom: 0.75rem; border-top: 1px solid var(--slate-100); padding-top: 1.5rem;">General Bylaws</h4>
+          <ul style="color: var(--slate-600); line-height: 1.6; padding-left: 1.25rem; list-style-type: decimal;">
+            <li style="margin-bottom: 0.75rem;"><strong>Membership Eligibility:</strong> Major seminary libraries, liturgical colleges, and ecclesiastical research centers approved by the Synodal Commission are eligible to apply for full membership.</li>
+            <li style="margin-bottom: 0.75rem;"><strong>Resource Sharing:</strong> All member libraries agree to participate in Inter-Library Loans (ILL) and Document Delivery Services (DDS) subject to local cataloging constraints.</li>
+            <li style="margin-bottom: 0.75rem;"><strong>Database Subscriptions:</strong> Subscriptions to international portals (e.g., ATLA, EBSCO) are co-funded by participating institutions based on user registration numbers.</li>
+            <li style="margin-bottom: 0.75rem;"><strong>Manuscript Digitization:</strong> Digital archives of rare Syriac works remain the shared academic property of the consortium for scholarly use, preserving copyright attributions.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Right Column: Committee -->
+      <aside class="libraries-column" style="flex: 1.2;">
+        <div class="section-title-area">
+          <h3 class="section-title">Executive Committee</h3>
+        </div>
+        
+        <div class="libraries-grid-1">
+          
+          <!-- Member 1 -->
+          <div class="library-card" style="padding: 1.25rem;">
+            <div class="lib-info">
+              <h4 style="font-size: 1.05rem; margin-bottom: 0.25rem;">Synod of the Syro-Malabarian Church</h4>
+              <p style="font-size: 0.85rem; color: var(--primary-accent); font-weight: 600; margin-bottom: 0.5rem;">Consortium Patron / President</p>
+              <p style="font-size: 0.85rem; color: var(--slate-600);">Bishop of Palai, Liturgical Scholar, and Chairman of the Synodal Commission.</p>
+            </div>
+          </div>
+
+          <!-- Member 2 -->
+          <div class="library-card" style="padding: 1.25rem;">
+            <div class="lib-info">
+              <h4 style="font-size: 1.05rem; margin-bottom: 0.25rem;">Governing Body</h4>
+              <p style="font-size: 0.85rem; color: var(--primary-accent); font-weight: 600; margin-bottom: 0.5rem;">General Coordinator</p>
+              <p style="font-size: 0.85rem; color: var(--slate-600);">Chief Librarian at Paurastya Vidyapitham, specialized in Patristic archives.</p>
+            </div>
+          </div>
+
+          <!-- Member 3 -->
+          <div class="library-card" style="padding: 1.25rem;">
+            <div class="lib-info">
+              <h4 style="font-size: 1.05rem; margin-bottom: 0.25rem;">Executive Commitee</h4>
+              <p style="font-size: 0.85rem; color: var(--primary-accent); font-weight: 600; margin-bottom: 0.5rem;">Treasurer</p>
+              <p style="font-size: 0.85rem; color: var(--slate-600);">Administrator at St. Thomas Seminary, managing consortium subscriptions.</p>
+            </div>
+          </div>
+
+          <!-- Member 4 -->
+          <div class="library-card" style="padding: 1.25rem;">
+            <div class="lib-info">
+              <h4 style="font-size: 1.05rem; margin-bottom: 0.25rem;">Specialized Commitee</h4>
+              <p style="font-size: 0.85rem; color: var(--primary-accent); font-weight: 600; margin-bottom: 0.5rem;">Executive Secretary</p>
+              <p style="font-size: 0.85rem; color: var(--slate-600);">Head of Cataloging at Mangalapuzha Seminary Library.</p>
+            </div>
+          </div>
+
+        </div>
+      </aside>
+
+    </div>
+
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="logo-link">
+          <div class="logo-icon" style="color: white;">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 21C12 21 7.5 17.5 3 17.5V4.5C7.5 4.5 12 8 12 8C12 8 16.5 4.5 21 4.5V17.5C16.5 17.5 12 21 12 21Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M12 8V21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h1 style="color: white; font-size: 1.1rem;">SMS Library Consortium</h1>
+        </a>
+        <p>A collaborative academic repository and shared cataloging index serving theological colleges and historical research centers.</p>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Consortium Pages</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="union-catalogue.html">Union Catalogue</a></li>
+          <li><a href="e-resources.html">E-Resources</a></li>
+          <li><a href="member-libraries.html">Member Libraries</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <ul class="footer-links">
+          <li><a href="institutional-repository.html">Theses & Articles</a></li>
+          <li><a href="digital-archives.html">Manuscripts & Photos</a></li>
+          <li><a href="training.html">Training Webinars</a></li>
+          <li><a href="services.html">Consortium Services</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul class="contact-info">
+          <li>
+            <svg class="contact-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            <span>+91 481 257 843</span>
+          </li>
+          <li>
+            <svg class="contact-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            <span>info@smsconsortium.org</span>
+          </li>
+          <li>
+            <svg class="contact-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span>Ernakulam, Kerala, India, XXXXXX</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Syro-Malabar Seminary Library Consortium. All Rights Reserved.</p>
+      <div class="footer-legal-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="consortium.html">Consortium Bylaws</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Search JavaScript dependencies -->
+  <script src="pdfs_index.js"></script>
+  <script src="search.js"></script>
+
+</body>
+</html>
+

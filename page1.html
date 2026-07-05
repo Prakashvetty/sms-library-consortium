@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Choose Institution | SMS Library Consortium</title>
+  <meta name="description" content="Select your seminary institution to log in to the SMS Library Consortium.">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="logo-link">
+        <div class="logo-icon">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M12 21C12 21 7.5 17.5 3 17.5V4.5C7.5 4.5 12 8 12 8C12 8 16.5 4.5 21 4.5V17.5C16.5 17.5 12 21 12 21Z"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M12 8V21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M12 4V8" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            <path d="M10 6H14" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </div>
+        <div class="logo-text">
+          <h1>SMS Library Consortium</h1>
+          <p>Connecting Seminary Libraries</p>
+        </div>
+      </a>
+
+      <!-- Mobile Toggle -->
+      <button class="mobile-toggle" id="mobile-menu-toggle" aria-label="Toggle navigation">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4 6H20M4 12H20M4 18H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" />
+        </svg>
+      </button>
+
+      <!-- Desktop Nav -->
+      <nav class="nav-menu" id="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="union-catalogue.html" class="nav-link">Union Catalogue</a>
+        <a href="e-resources.html" class="nav-link">E-Resources</a>
+        <a href="institutional-repository.html" class="nav-link">Institutional Repository</a>
+        <a href="digital-archives.html" class="nav-link">Digital Archives</a>
+        <a href="member-libraries.html" class="nav-link">Member Libraries</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="training.html" class="nav-link">Training</a>
+        <a href="consortium.html" class="nav-link">Consortium</a>
+              <!-- Mobile Login/Sign Up (Visible only on Mobile Drawer) -->
+        <div class="mobile-login-wrapper">
+          <a href="page1.html" class="btn-primary-mobile">Login</a>
+          <a href="#" class="btn-outline-mobile">Sign Up</a>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn search-trigger-btn"
+          onclick="document.getElementById('search-modal').classList.add('active'); document.getElementById('search-modal-input').focus();"
+          aria-label="Open search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M21 21L15 15M17 10C17 13.866 13.866 17 10 17C6.13401 17 3 13.866 3 10C3 6.13401 6.13401 3 10 3C13.866 3 17 6.13401 17 10Z"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+        <a href="#" class="btn-outline-sm">Sign Up</a>
+        <a href="page1.html" class="btn-primary-sm">Login</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Auth Main Layout -->
+  <main class="auth-main-layout">
+    <div class="container auth-flex-container">
+      <div class="auth-card-wrapper">
+        <div class="auth-card-label"></div>
+        <div class="auth-card">
+
+          <!-- Card Header Section -->
+          <div class="auth-header">
+            <div class="auth-logo-badge blue">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+              </svg>
+            </div>
+            <div class="auth-header-text">
+              <span class="subtext">Access to</span>
+              <span class="maintext">SMS Library Consortium</span>
+            </div>
+          </div>
+
+          <hr class="auth-divider">
+
+          <!-- Card Body: Institution Search Section -->
+          <div class="inst-intro">
+            <div class="inst-badge">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"></path>
+              </svg>
+            </div>
+            <div class="inst-intro-text">
+              <h2>Find Your Institution</h2>
+              <p>Your Seminary.</p>
+            </div>
+          </div>
+
+          <!-- Search Field & Autocomplete -->
+          <div class="inst-search-wrapper">
+            <div class="inst-search-input-group">
+              <input type="text" id="inst-search-input" placeholder="Search your institution..." autocomplete="off">
+              <button type="button" id="inst-search-btn" class="inst-search-btn" aria-label="Search">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+              </button>
+            </div>
+
+            <!-- Filtered suggestions -->
+            <div id="inst-search-results" class="inst-search-results hidden"></div>
+          </div>
+
+          <!-- Example Link Box -->
+          <div class="inst-example-box" id="inst-example-click">
+            <span>Example: St. Joseph Pontifical Seminary</span>
+          </div>
+
+          <!-- Remember Choice Option -->
+          <div class="checkbox-group">
+            <label class="custom-checkbox">
+              <input type="checkbox" id="remember-choice" checked>
+              <span class="checkmark"></span>
+              <span class="label-text">Remember this choice</span>
+            </label>
+          </div>
+
+          <!-- Card Footer Details -->
+          <div class="auth-card-footer">
+            <div class="info-link">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="16" x2="12" y2="12"></line>
+                <line x1="12" y1="8" x2="12.01" y2="8"></line>
+              </svg>
+              <a href="#"
+                onclick="alert('The Syro-Malabar Seminary Library Consortium links your local library credentials to central digital resources and indices.')">Learn
+                more</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="logo-link">
+          <div class="logo-icon" style="color: white;">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M12 21C12 21 7.5 17.5 3 17.5V4.5C7.5 4.5 12 8 12 8C12 8 16.5 4.5 21 4.5V17.5C16.5 17.5 12 21 12 21Z"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M12 8V21" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h1 style="color: white; font-size: 1.1rem;">SMS Library Consortium</h1>
+        </a>
+        <p>A collaborative academic repository and shared cataloging index serving theological colleges and historical
+          research centers.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Consortium Pages</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="union-catalogue.html">Union Catalogue</a></li>
+          <li><a href="e-resources.html">E-Resources</a></li>
+          <li><a href="member-libraries.html">Member Libraries</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <ul class="footer-links">
+          <li><a href="institutional-repository.html">Theses & Articles</a></li>
+          <li><a href="digital-archives.html">Manuscripts & Photos</a></li>
+          <li><a href="training.html">Training Webinars</a></li>
+          <li><a href="services.html">Consortium Services</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul class="contact-info">
+          <li>
+            <svg class="contact-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+              </path>
+            </svg>
+            <span>+91 481 257 843</span>
+          </li>
+          <li>
+            <svg class="contact-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            <span>info@smsconsortium.org</span>
+          </li>
+          <li>
+            <svg class="contact-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span>Ernakulam, Kerala, India, XXXXXX </span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Syro-Malabar Seminary Library Consortium. All Rights Reserved.</p>
+      <div class="footer-legal-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="consortium.html">Consortium Bylaws</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Search JavaScript dependencies -->
+  <script src="data.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const searchInput = document.getElementById("inst-search-input");
+      const searchResults = document.getElementById("inst-search-results");
+      const searchBtn = document.getElementById("inst-search-btn");
+      const exampleBox = document.getElementById("inst-example-click");
+      const rememberCheckbox = document.getElementById("remember-choice");
+
+      // Auto-redirect if institution is remembered
+      const saved = localStorage.getItem("remembered_institution");
+      const urlParams = new URLSearchParams(window.location.search);
+      if (saved && !urlParams.has("change")) {
+        window.location.href = "login.html?institution=" + encodeURIComponent(saved);
+        return;
+      }
+
+      function showResults(query) {
+        searchResults.innerHTML = "";
+        if (!query.trim()) {
+          searchResults.classList.add("hidden");
+          return;
+        }
+
+        const filtered = data.filter(item =>
+          item.toLowerCase().includes(query.toLowerCase())
+        );
+
+        if (filtered.length === 0) {
+          const emptyDiv = document.createElement("div");
+          emptyDiv.className = "search-result-item no-hover";
+          emptyDiv.textContent = "No institutions found";
+          searchResults.appendChild(emptyDiv);
+        } else {
+          filtered.forEach(item => {
+            const itemDiv = document.createElement("div");
+            itemDiv.className = "search-result-item";
+
+            // Icon
+            const iconSpan = document.createElement("span");
+            iconSpan.className = "item-icon";
+            iconSpan.innerHTML = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"></path></svg>`;
+            itemDiv.appendChild(iconSpan);
+
+            // Name
+            const nameSpan = document.createElement("span");
+            nameSpan.className = "item-text";
+            nameSpan.textContent = item;
+            itemDiv.appendChild(nameSpan);
+
+            itemDiv.addEventListener("click", () => {
+              selectInstitution(item);
+            });
+            searchResults.appendChild(itemDiv);
+          });
+        }
+        searchResults.classList.remove("hidden");
+      }
+
+      function selectInstitution(name) {
+        if (rememberCheckbox.checked) {
+          localStorage.setItem("remembered_institution", name);
+        } else {
+          localStorage.removeItem("remembered_institution");
+        }
+        window.location.href = "login.html?institution=" + encodeURIComponent(name);
+      }
+
+      // Input listener
+      searchInput.addEventListener("input", (e) => {
+        showResults(e.target.value);
+      });
+
+      // Search button listener
+      searchBtn.addEventListener("click", () => {
+        const query = searchInput.value.trim();
+        if (query) {
+          const filtered = data.filter(item =>
+            item.toLowerCase().includes(query.toLowerCase())
+          );
+          if (filtered.length > 0) {
+            selectInstitution(filtered[0]);
+          } else {
+            alert("No matching institutions found.");
+          }
+        }
+      });
+
+      // Example click
+      exampleBox.addEventListener("click", () => {
+        searchInput.value = "St. Joseph Pontifical Seminary Aluva";
+        showResults("St. Joseph Pontifical Seminary Aluva");
+      });
+
+      // Close suggestions when clicking outside
+      document.addEventListener("click", (e) => {
+        if (!e.target.closest(".inst-search-wrapper")) {
+          searchResults.classList.add("hidden");
+        }
+      });
+    });
+  </script>
+  <!-- Search JavaScript dependencies -->
+  <script src="pdfs_index.js"></script>
+  <script src="search.js"></script>
+</body>
+
+</html>
